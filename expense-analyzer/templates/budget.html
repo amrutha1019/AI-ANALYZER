@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Budget</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+<h2>Enter Trip Details</h2>
+
+<a href="/logout">Logout</a>
+
+<form method="POST">
+<input type="number" name="budget" placeholder="Enter Budget ₹" required>
+<input type="text" name="place" placeholder="Enter Place" required>
+<button type="submit">Analyze</button>
+</form>
+
+</div>
+</body>
+</html>

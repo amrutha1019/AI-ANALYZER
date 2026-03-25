@@ -1,0 +1,101 @@
+/* 🌈 Animated Gradient Background */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+
+    background: linear-gradient(270deg, #667eea, #764ba2, #ff758c, #42e695);
+    background-size: 800% 800%;
+    animation: gradientMove 10s ease infinite;
+
+    color: white;
+}
+
+/* 🔄 Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 💎 Glass Container */
+.container {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    color: black;
+    width: 350px;
+    margin: 60px auto;
+    padding: 25px;
+
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+/* 🧾 Inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+
+    border-radius: 10px;
+    border: none;
+    outline: none;
+
+    font-size: 14px;
+}
+
+/* 🎯 Button */
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+
+    background: #667eea;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* ✨ Button Hover */
+button:hover {
+    background: #5a67d8;
+    transform: scale(1.05);
+}
+
+/* 🔗 Links (Login/Register/Logout) */
+a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* 📊 Result Section */
+.result {
+    margin-top: 20px;
+}
+
+/* 📉 Chart */
+canvas {
+    margin-top: 20px;
+}
+
+/* 📝 Lists */
+ul {
+    text-align: left;
+    padding-left: 20px;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+<h2>📍 {{ place }}</h2>
+
+<p>🍔 Food: ₹{{ food }}</p>
+<p>🚗 Transport: ₹{{ transport }}</p>
+<p>🎮 Entertainment: ₹{{ entertainment }}</p>
+<p>📦 Others: ₹{{ others }}</p>
+
+<h3>Tips</h3>
+<ul>
+{% for t in tips %}
+<li>{{ t }}</li>
+{% endfor %}
+</ul>
+
+<h3>📍 Places to Visit</h3>
+<ul>
+{% for p in places %}
+<li>{{ p }}</li>
+{% endfor %}
+</ul>
+
+<canvas id="chart"></canvas>
+
+<a href="/budget">⬅ Back</a>
+
+</div>
+
+<script>
+new Chart(document.getElementById("chart"), {
+    type: 'pie',
+    data: {
+        labels: ["Food","Transport","Entertainment","Others"],
+        datasets: [{
+            data: [{{ food }}, {{ transport }}, {{ entertainment }}, {{ others }}]
+        }]
+    }
+});
+</script>
+
+</body>
+</html>
